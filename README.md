@@ -36,13 +36,13 @@ Throughout these assignments, I developed the following technical and analytical
                 I used AI tools as a learning and technical support resource throughout these assignments. I primarily used AI to debug Python code, resolve syntax errors, troubleshoot runtime errors, and understand error messages. AI also helped me clarify machine learning concepts, understand library functions, and identify potential solutions to implementation issues. I reviewed the AI-generated suggestions to ensure they aligned with the assignment requirements and helped improve my understanding of the concepts. The primary purpose of using AI was to support my learning, improve my coding skills, and strengthen my problem-solving abilities.<br>
                 <br>
                 ## Projects completed in this course:<br>
-                Project 1 Chapter 1: Machine Learning Review<br>
-                Project 2 Chapter 3: Classification<br>
-                Project 3 Chapter 5: Support Vector Machines<br>
-                Project 4 Chapter 6: Decision Trees<br>
-                Project 5 Chapter 8: Dimensionality Reduction<br>
-                Project 6 Chapter 10: Artificial Neural Networks<br>
-                Project 7 Chapter 16: Natural Language Processing<br>
+                Project 1: Machine Learning Review<br>
+                Project 2: Classification<br>
+                Project 3: Support Vector Machines<br>
+                Project 4: Decision Trees<br>
+                Project 5: Dimensionality Reduction<br>
+                Project 6: Introduction to Artificial Neural Networks<br>
+                Project 7: Natural Language Processing<br>
                 <br>
                 ## Link to the Project Notebooks:<br>
                 [Project notebooks on Google Drive](https://drive.google.com/drive/folders/14rkkdls2MRXO9n2tUeEWS67tjSfHTKRm?usp=sharing)<br>
